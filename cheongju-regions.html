@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>청주 지역별 과외 안내 - 청주 전과목 일대일 과외</title>
+<meta name="description" content="충청북도 청주시 상당구·서원구·흥덕구·청원구 전 지역에서 일대일 맞춤 과외가 가능합니다. 학교·동네로 바로 찾아보세요." />
+<meta name="keywords" content="청주 과외, 청주 일대일 과외, 청주 수학과외, 청주 영어과외, 청주 국어과외, 청주 지역별 과외, 청주 방문과외, 청주 비대면과외, 청주 검정고시 과외, 상당구 과외, 용암동 과외, 서원구 과외, 분평동 과외, 흥덕구 과외, 가경동 과외, 청원구 과외, 오창읍 과외" />
+<link rel="canonical" href="https://cheongju-tutoring.co.kr/cheongju-regions.html" />
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans KR', sans-serif; color: #1a1a1a; background: #fff; word-break: keep-all; }
+
+.navbar {
+  position: sticky; top: 0; z-index: 1000;
+  background: #fff; box-shadow: 0 1px 6px rgba(0,0,0,0.08);
+  display: flex; align-items: center; gap: 12px;
+  padding: 12px 32px;
+}
+.navbar-brand { display: flex; align-items: center; gap: 8px; font-weight: 700; color: #0D2B6B; font-size: 16px; text-decoration: none; white-space: nowrap; flex-shrink: 0; }
+.navbar-brand img { width: 26px; height: 26px; }
+.navbar-links { display: flex; align-items: center; gap: 20px; overflow-x: auto; flex: 1; min-width: 0; scrollbar-width: thin; scrollbar-color: rgba(13,43,107,0.25) transparent; }
+.navbar-links::-webkit-scrollbar { height: 5px; }
+.navbar-links::-webkit-scrollbar-thumb { background: rgba(13,43,107,0.25); border-radius: 3px; }
+.navbar-links::-webkit-scrollbar-track { background: transparent; }
+.navbar-links a.nav-link { color: #444; font-size: 14px; font-weight: 500; text-decoration: none; padding: 6px 2px; border-bottom: 2px solid transparent; white-space: nowrap; flex-shrink: 0; }
+.navbar-links a.nav-link:hover, .navbar-links a.nav-link.active { color: #0D2B6B; border-bottom-color: #FFB400; }
+.navbar-cta { background: #0D2B6B; color: #fff; font-size: 13px; font-weight: 700; padding: 9px 16px; border-radius: 20px; text-decoration: none; white-space: nowrap; flex-shrink: 0; }
+.navbar-cta:hover { background: #0a2054; }
+@media (max-width: 600px) {
+  .navbar { padding: 10px 16px; gap: 8px; }
+  .navbar-brand span { display: none; }
+  .navbar-links { gap: 12px; }
+  .navbar-links a.nav-link { font-size: 13px; }
+  .navbar-cta { padding: 8px 12px; font-size: 12px; }
+}
+
+.page-header { background: #F5F7FB; padding: 48px 40px 28px; }
+.page-title { font-size: 30px; font-weight: 800; color: #1a1a1a; line-height: 1.35; }
+.page-accent { color: #0D2B6B; }
+.page-count { font-size: 17px; font-weight: 400; color: #999; margin-left: 6px; }
+.page-sub { margin-top: 12px; font-size: 14px; color: #666; line-height: 1.8; }
+
+.search-wrap { padding: 24px 40px 0; background: #F5F7FB; }
+.center-search {
+  width: 100%; max-width: 440px; padding: 12px 16px; border-radius: 10px;
+  border: 1.5px solid #cfd7e8; font-size: 14px; font-family: 'Noto Sans KR', sans-serif;
+  outline: none; background: #fff;
+}
+.center-search:focus { border-color: #0D2B6B; }
+
+.chip-row { display: flex; gap: 8px; flex-wrap: wrap; padding: 20px 40px 32px; background: #F5F7FB; }
+.region-chip {
+  display: inline-flex; align-items: center; gap: 6px; padding: 7px 16px; border-radius: 18px;
+  background: #fff; border: 1.5px solid #E0E6F0; color: #444; font-size: 13px; font-weight: 500;
+  text-decoration: none; transition: all 0.2s;
+}
+.region-chip:hover { background: #0D2B6B; color: #fff; border-color: #0D2B6B; }
+.region-chip span { color: #999; font-size: 11px; }
+.region-chip:hover span { color: rgba(255,255,255,0.7); }
+
+.centers-main { padding: 40px 40px 20px; }
+.center-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+.center-card { min-height: 200px; scroll-margin-top: 70px; }
+.card-front {
+  width: 100%; height: 100%; box-sizing: border-box; display: flex; flex-direction: column;
+  background: #fff; border: 1px solid #E0E6F0; border-radius: 12px; padding: 18px 18px;
+  transition: box-shadow 0.2s;
+}
+.center-card:hover .card-front { box-shadow: 0 4px 16px rgba(13,43,107,0.10); }
+.card-top-row { display: flex; align-items: center; justify-content: space-between; gap: 6px; margin-bottom: 8px; flex-wrap: wrap; }
+.center-brand {
+  display: inline-block; font-size: 12px; font-weight: 700; padding: 6px 12px; border-radius: 14px;
+  background: #E8EFFE; color: #0D2B6B;
+}
+.center-name { font-size: 18px; font-weight: 700; color: #1a1a1a; margin-bottom: 6px; }
+.center-reg { font-size: 12.5px; color: #999; line-height: 1.5; margin-bottom: 10px; }
+.center-addr.filled { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 4px; }
+.dong-tag { font-size: 12px; background: #F0F4FF; color: #0D2B6B; padding: 4px 10px; border-radius: 10px; font-weight: 500; }
+.dong-tag.dong-more { background: #F5F5F5; color: #888; }
+
+.school-details { margin-top: 10px; }
+.school-details summary {
+  cursor: pointer; list-style: none; font-size: 13px; font-weight: 700; color: #0D2B6B;
+  padding: 8px 0; display: flex; align-items: center; gap: 6px;
+}
+.school-details summary::-webkit-details-marker { display: none; }
+.school-details summary::before { content: '▸'; font-size: 11px; }
+.school-details[open] summary::before { content: '▾'; }
+.school-type-group { margin-top: 10px; margin-bottom: 10px; }
+.school-type-label { font-size: 12px; font-weight: 700; color: #0D2B6B; margin-bottom: 6px; }
+.school-list { display: flex; flex-wrap: wrap; gap: 6px; }
+.school-item { font-size: 12px; padding: 5px 9px; border-radius: 7px; background: #F8F6F0; border: 1px solid #E5E1D8; color: #333; }
+
+.detail-btn {
+  margin-top: 14px; width: 100%; box-sizing: border-box;
+  background: #0D2B6B; color: #fff; font-size: 14px; font-weight: 700;
+  padding: 12px 16px; border-radius: 10px; text-decoration: none;
+  display: flex; align-items: center; justify-content: center; gap: 6px;
+  font-family: 'Noto Sans KR', sans-serif; transition: background 0.2s;
+}
+.detail-btn:hover { background: #0a2054; }
+.detail-btn i { font-size: 13px; }
+
+.no-result { display: none; text-align: center; padding: 60px 20px; color: #999; font-size: 14px; }
+
+.cta-section { background: #FFF3E0; padding: 48px 40px; text-align: center; }
+.cta-section h2 { font-size: 20px; font-weight: 700; color: #1a1a1a; margin-bottom: 10px; }
+.cta-section p { font-size: 14px; color: rgba(0,0,0,0.6); margin-bottom: 24px; line-height: 1.8; }
+.btn-primary {
+  background: #FFB400; color: #0D2B6B; border: none;
+  padding: 14px 30px; border-radius: 8px; font-size: 15px; font-weight: 700;
+  cursor: pointer; font-family: 'Noto Sans KR', sans-serif;
+  text-decoration: none; display: inline-block;
+}
+
+.footer { background: #0D1C3B; color: rgba(255,255,255,0.6); padding: 40px; font-size: 13px; line-height: 1.9; }
+.footer strong { color: rgba(255,255,255,0.9); font-size: 16px; display: block; margin-bottom: 10px; }
+
+.floating-btn {
+  position: fixed; bottom: 28px; right: 24px;
+  background: #FFB400; color: #0D2B6B; font-weight: 700; font-size: 14px;
+  padding: 14px 22px; border-radius: 30px; border: none; cursor: pointer;
+  font-family: 'Noto Sans KR', sans-serif; box-shadow: 0 4px 16px rgba(255,180,0,0.4);
+  display: flex; align-items: center; gap: 8px; z-index: 999;
+  text-decoration: none; transition: transform 0.2s;
+}
+.floating-btn:hover { transform: translateY(-2px); }
+
+.top-btn {
+  position: fixed; bottom: 28px; left: 24px;
+  width: 46px; height: 46px; border-radius: 50%;
+  background: #0D2B6B; color: #fff; border: none; cursor: pointer;
+  display: flex; align-items: center; justify-content: center; font-size: 18px;
+  box-shadow: 0 4px 16px rgba(13,43,107,0.35); z-index: 999;
+  opacity: 0; pointer-events: none; transform: translateY(10px);
+  transition: opacity 0.25s, transform 0.25s;
+}
+.top-btn.show { opacity: 1; pointer-events: auto; transform: translateY(0); }
+
+@media (max-width: 600px) {
+  .page-header { padding: 36px 20px 22px; }
+  .page-title { font-size: 22px; }
+  .page-count { font-size: 14px; }
+  .search-wrap, .chip-row, .centers-main, .cta-section { padding-left: 20px; padding-right: 20px; }
+  .footer { padding: 32px 20px; }
+  .center-grid { grid-template-columns: 1fr; }
+}
+
+.school-details-btn {
+  margin-top: 10px; cursor: pointer; background: none; border: none; padding: 8px 0;
+  font-size: 13px; font-weight: 700; color: #0D2B6B; display: flex; align-items: center; gap: 6px;
+  font-family: 'Noto Sans KR', sans-serif;
+}
+.school-details-btn i { font-size: 11px; }
+
+.school-backdrop {
+  display: none; position: fixed; inset: 0; background: rgba(13,29,64,0.5); z-index: 1100;
+}
+.school-backdrop.show { display: block; }
+.school-modal {
+  display: none; position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%);
+  width: 90%; max-width: 480px; max-height: 82vh; overflow-y: auto;
+  background: #fff; border-radius: 14px; padding: 24px 22px; z-index: 1200;
+  box-shadow: 0 16px 44px rgba(0,0,0,0.28);
+}
+.school-modal.show { display: block; }
+.school-modal-close {
+  position: absolute; top: 12px; right: 14px; background: none; border: none;
+  font-size: 22px; line-height: 1; color: #999; cursor: pointer; padding: 4px;
+}
+.school-modal-title { font-size: 17px; font-weight: 700; color: #0D2B6B; margin-bottom: 4px; padding-right: 24px; }
+.school-modal-count { font-size: 13px; color: #999; margin-bottom: 4px; }
+.school-modal-hint { font-size: 12px; color: #0D2B6B; background: #F0F6FF; border-radius: 8px; padding: 8px 10px; margin-bottom: 14px; line-height: 1.6; }
+.school-modal-search {
+  width: 100%; padding: 9px 12px; border-radius: 8px; margin-bottom: 14px;
+  border: 1.5px solid #ddd6c8; font-size: 13px; font-family: 'Noto Sans KR', sans-serif; outline: none;
+}
+.school-modal-search:focus { border-color: #0D2B6B; }
+.dong-chip-row { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 14px; }
+.dong-chip {
+  font-size: 11.5px; padding: 5px 10px; border-radius: 12px; cursor: pointer;
+  background: #F0F4FF; border: 1px solid #DCE4F5; color: #0D2B6B; font-family: 'Noto Sans KR', sans-serif;
+}
+.dong-chip.active { background: #0D2B6B; color: #fff; border-color: #0D2B6B; }
+.school-empty { font-size: 13px; color: #999; text-align: center; padding: 20px 0; }
+
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+  <a href="index.html" class="navbar-brand"><img src="favicon.svg" alt="청주 전과목 일대일 과외"><span>청주 전과목 일대일 과외</span></a>
+  <div class="navbar-links">
+    <a href="index.html" class="nav-link">홈</a>
+    <a href="index.html#about" class="nav-link">수업 방식</a>
+    <a href="cheongju-regions.html" class="nav-link active">지역별 과외 안내</a>
+    <a href="cheongju-academy-finder.html" class="nav-link">청주 학원 찾기</a>
+    <a href="검정고시-과외.html" class="nav-link">검정고시 과외</a>
+    <a href="국제학교-과외.html" class="nav-link">국제학교 과외</a>
+    <a href="news.html" class="nav-link">입시뉴스</a>
+    <a href="tuition.html" class="nav-link">수강료</a>
+    <a href="reviews.html" class="nav-link">후기</a>
+  </div>
+  <a href="consult.html" class="navbar-cta">상담신청</a>
+</nav>
+
+<div class="page-header">
+  <h1 class="page-title">청주 <span class="page-accent">지역별</span> 과외 안내<span class="page-count">(4개 구)</span></h1>
+  <p class="page-sub">충청북도 청주시 전 지역(4개 구) 어디서나 일대일 맞춤 과외 매칭이 가능합니다. 비대면 화상 수업은 전 지역 동일하게 진행되며, 대면 방문 수업은 지역별 선생님 배정 상황에 따라 달라질 수 있습니다.</p>
+</div>
+
+<div class="search-wrap">
+  <input type="text" id="centerSearch" class="center-search" placeholder="구 이름으로 검색 (예: 청원구)" oninput="filterCenters(this.value)">
+</div>
+
+<div class="chip-row">
+    <a href="#card-상당구" class="region-chip">상당구</a>
+    <a href="#card-서원구" class="region-chip">서원구</a>
+    <a href="#card-흥덕구" class="region-chip">흥덕구</a>
+    <a href="#card-청원구" class="region-chip">청원구</a>
+  </div>
+
+<div class="centers-main">
+  <div class="center-grid" id="centerGrid">
+
+    <div id="card-상당구" class="center-card" data-name="상당구" data-search="상당구 청주 상당구 과외 청주 상당구 수학과외 청주 상당구 영어과외 청주 상당구 국어과외 청주 상당구 과학과외 청주 상당구 사회과외 청주 상당구 일대일과외 청주 상당구 비대면과외 청주 상당구 방문과외 가덕초등학교 갈원초등학교 경덕초등학교 경산초등학교 교동초등학교 금천초등학교 남일초등학교 낭성초등학교 덕성초등학교 동주초등학교 문의초등학교 문의초등학교 도원분교 미원초등학교 미원초등학교 금관분교 산성초등학교 상당초등학교 서경초등학교 서촌초등학교 서현초등학교 석교초등학교 수성초등학교 수성초등학교 구성분교 용담초등학교 용담초등학교 현양원분교 용아초등학교 용암초등학교 원봉초등학교 원평초등학교 주성초등학교 주중초등학교 중앙초등학교 증안초등학교 창신초등학교 청주대성초등학교 한벌초등학교 행정초등학교 가덕중학교 경덕중학교 금천중학교 문의중학교 미원중학교 서경중학교 서현중학교 용아중학교 용암중학교 원봉중학교 원평중학교 주성중학교 청주중학교 금천고등학교 상당고등학교 주성고등학교 청주대성고등학교 남평초등학교 대성여자중학교 운호중학교 청주동중학교 충북대학교 사범대학 부설중학교 세광고등학교 청주IT고등학교 청주신흥고등학교 청주하이텍고등학교 충북상업정보고등학교 한국교원대학교 부설고등학교">
+      <div class="card-front">
+        <div class="card-top-row">
+          <div class="center-brand brand-wawa">청주 상당구</div>
+        </div>
+        <div class="center-name">충청북도 청주시 상당구</div>
+        <div class="center-reg">관할 학교 64개 기준 서비스 가능 지역</div>
+        <div class="center-addr filled"><span class="dong-tag">낭성면</span><span class="dong-tag">미원면</span><span class="dong-tag">가덕면</span><span class="dong-tag">남일면</span><span class="dong-tag">문의면</span><span class="dong-tag">중앙동</span><span class="dong-tag">성안동</span><span class="dong-tag">탑·대성동</span><span class="dong-tag">영운동</span><span class="dong-tag">금천동</span><span class="dong-tag">용담·명암·산성동</span><span class="dong-tag">용암1동</span><span class="dong-tag">용암2동</span></div>
+        <button type="button" class="school-details-btn" onclick="openRegionModal('충청북도|상당구')"><i class="ti ti-chevron-right"></i> 이 지역 학교 목록 보기</button>
+        <a href="consult.html" class="detail-btn"><i class="ti ti-message-circle-2"></i> 이 지역 과외 상담 신청</a>
+      </div>
+    </div>
+
+    <div id="card-서원구" class="center-card" data-name="서원구" data-search="서원구 청주 서원구 과외 청주 서원구 수학과외 청주 서원구 영어과외 청주 서원구 국어과외 청주 서원구 과학과외 청주 서원구 사회과외 청주 서원구 일대일과외 청주 서원구 비대면과외 청주 서원구 방문과외 개신초등학교 남성초등학교 남이초등학교 모충초등학교 분평초등학교 비상초등학교 사직초등학교 산남초등학교 새터초등학교 샛별초등학교 생명초등학교 서원초등학교 성화초등학교 수곡초등학교 양청초등학교 용성초등학교 운동초등학교 죽림초등학교 직지초등학교 진흥초등학교 청남초등학교 현도초등학교 남성중학교 산남중학교 생명중학교 성화중학교 수곡중학교 양청중학교 용성중학교 운동중학교 현도중학교 산남고등학교 서원고등학교 양청고등학교 운호고등학교 충북고등학교 충북여자고등학교 봉덕초등학교 대성중학교 일신여자중학교 청주여자중학교 충북여자중학교 양업고등학교 청주고등학교 청주여자고등학교 충북공업고등학교 충북에너지고등학교">
+      <div class="card-front">
+        <div class="card-top-row">
+          <div class="center-brand brand-wawa">청주 서원구</div>
+        </div>
+        <div class="center-name">충청북도 청주시 서원구</div>
+        <div class="center-reg">관할 학교 47개 기준 서비스 가능 지역</div>
+        <div class="center-addr filled"><span class="dong-tag">남이면</span><span class="dong-tag">현도면</span><span class="dong-tag">사직1동</span><span class="dong-tag">사직2동</span><span class="dong-tag">사창동</span><span class="dong-tag">모충동</span><span class="dong-tag">분평동</span><span class="dong-tag">산남동</span><span class="dong-tag">수곡1동</span><span class="dong-tag">수곡2동</span><span class="dong-tag">성화·개신·죽림동</span></div>
+        <button type="button" class="school-details-btn" onclick="openRegionModal('충청북도|서원구')"><i class="ti ti-chevron-right"></i> 이 지역 학교 목록 보기</button>
+        <a href="consult.html" class="detail-btn"><i class="ti ti-message-circle-2"></i> 이 지역 과외 상담 신청</a>
+      </div>
+    </div>
+
+    <div id="card-흥덕구" class="center-card" data-name="흥덕구" data-search="흥덕구 청주 흥덕구 과외 청주 흥덕구 수학과외 청주 흥덕구 영어과외 청주 흥덕구 국어과외 청주 흥덕구 과학과외 청주 흥덕구 사회과외 청주 흥덕구 일대일과외 청주 흥덕구 비대면과외 청주 흥덕구 방문과외 가경초등학교 각리초등학교 강내초등학교 강서초등학교 단재초등학교 만수초등학교 복대초등학교 봉명초등학교 봉정초등학교 북일초등학교 비봉초등학교 솔강초등학교 솔밭초등학교 오송솔미초등학교 오송초등학교 옥산국민학교 옥산초등학교 옥포초등학교 운천초등학교 청주내곡초등학교 청주소로초등학교 풍광초등학교 한솔초등학교 흥덕초등학교 가경중학교 각리중학교 복대중학교 봉명중학교 서원중학교 솔강중학교 솔밭중학교 오송중학교 옥산중학교 봉명고등학교 오송고등학교 흥덕고등학교 청주교육대학교 부설초등학교 세광중학교 청운중학교 청주중앙여자중학교 한국교원대학교 부설 미호중학교 일신여자고등학교 청주공업고등학교 청주여자상업고등학교 충북과학고등학교 충북예술고등학교">
+      <div class="card-front">
+        <div class="card-top-row">
+          <div class="center-brand brand-wawa">청주 흥덕구</div>
+        </div>
+        <div class="center-name">충청북도 청주시 흥덕구</div>
+        <div class="center-reg">관할 학교 46개 기준 서비스 가능 지역</div>
+        <div class="center-addr filled"><span class="dong-tag">오송읍</span><span class="dong-tag">강내면</span><span class="dong-tag">옥산면</span><span class="dong-tag">운천·신봉동</span><span class="dong-tag">복대1동</span><span class="dong-tag">복대2동</span><span class="dong-tag">가경동</span><span class="dong-tag">봉명1동</span><span class="dong-tag">봉명2·송정동</span><span class="dong-tag">강서1동</span><span class="dong-tag">강서2동</span></div>
+        <button type="button" class="school-details-btn" onclick="openRegionModal('충청북도|흥덕구')"><i class="ti ti-chevron-right"></i> 이 지역 학교 목록 보기</button>
+        <a href="consult.html" class="detail-btn"><i class="ti ti-message-circle-2"></i> 이 지역 과외 상담 신청</a>
+      </div>
+    </div>
+
+    <div id="card-청원구" class="center-card" data-name="청원구" data-search="청원구 청주 청원구 과외 청주 청원구 수학과외 청주 청원구 영어과외 청주 청원구 국어과외 청주 청원구 과학과외 청주 청원구 사회과외 청주 청원구 일대일과외 청주 청원구 비대면과외 청주 청원구 방문과외 내수초등학교 대길초등학교 덕벌초등학교 동화초등학교 북이초등학교 사천초등학교 상봉초등학교 석성초등학교 신송초등학교 오창초등학교 우암초등학교 율량초등학교 창리초등학교 청원초등학교 청주내덕초등학교 내수중학교 오창중학교 율량중학교 오창고등학교 청원고등학교 한국교원대학교 부설 월곡초등학교 송절중학교 청주남중학교 청주중앙중학교 대성여자상업고등학교 청석고등학교 청주농업고등학교 청주중앙여자고등학교 충북대학교 사범대학 부설고등학교 충북외국어고등학교">
+      <div class="card-front">
+        <div class="card-top-row">
+          <div class="center-brand brand-wawa">청주 청원구</div>
+        </div>
+        <div class="center-name">충청북도 청주시 청원구</div>
+        <div class="center-reg">관할 학교 30개 기준 서비스 가능 지역</div>
+        <div class="center-addr filled"><span class="dong-tag">내수읍</span><span class="dong-tag">오창읍</span><span class="dong-tag">북이면</span><span class="dong-tag">우암동</span><span class="dong-tag">내덕1동</span><span class="dong-tag">내덕2동</span><span class="dong-tag">율량·사천동</span><span class="dong-tag">오근장동</span></div>
+        <button type="button" class="school-details-btn" onclick="openRegionModal('충청북도|청원구')"><i class="ti ti-chevron-right"></i> 이 지역 학교 목록 보기</button>
+        <a href="consult.html" class="detail-btn"><i class="ti ti-message-circle-2"></i> 이 지역 과외 상담 신청</a>
+      </div>
+    </div>
+
+  </div>
+  <div class="no-result" id="noResult">검색 결과가 없습니다.</div>
+</div>
+
+<section class="cta-section">
+  <h2>우리 동네 과외 선생님이 궁금하다면</h2>
+  <p>학생 학년·희망 과목·거주 지역을 남겨주시면 담당 매니저가 바로 안내해드립니다.</p>
+  <a href="consult.html" class="btn-primary">무료 매칭 상담 신청</a>
+</section>
+
+<footer class="footer">
+  <strong>동화세상에듀코원격평생교육학원</strong>
+  (주)동화세상에듀코 | 사업자등록번호 : 201-81-27348 (통신판매업 신고번호 동대문 제0409호) | 대표자 : 김영철 | 대표전화 : 1899-2277<br>
+  (02580) 서울특별시 동대문구 왕산로 25 (신설동 89-79) 동화세상에듀코 빌딩<br><br>
+  © 2026 (주)동화세상에듀코. All rights reserved.
+</footer>
+
+<a href="https://open.kakao.com/o/sJ7JrYwi" target="_blank" rel="noopener" class="floating-btn">
+  <i class="ti ti-message-circle"></i> 카카오톡 상담
+</a>
+
+<button class="top-btn" id="topBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="맨 위로">
+  <i class="ti ti-arrow-up"></i>
+</button>
+<script>
+  (function() {
+    var btn = document.getElementById('topBtn');
+    window.addEventListener('scroll', function() {
+      if (window.scrollY > 400) { btn.classList.add('show'); }
+      else { btn.classList.remove('show'); }
+    });
+  })();
+</script>
+
+<script>
+function filterCenters(q) {
+  q = q.trim();
+  var cards = document.querySelectorAll('.center-card');
+  var visibleCount = 0;
+  cards.forEach(function(card) {
+    var haystack = card.dataset.name + ' ' + (card.dataset.search || '');
+    var match = !q || haystack.indexOf(q) !== -1;
+    card.style.display = match ? '' : 'none';
+    if (match) visibleCount++;
+  });
+  document.getElementById('noResult').style.display = visibleCount === 0 ? 'block' : 'none';
+}
+
+(function() {
+  var q = new URLSearchParams(location.search).get('q');
+  if (q) {
+    var input = document.getElementById('centerSearch');
+    input.value = q;
+    filterCenters(q);
+  }
+})();
+</script>
+
+
+<div class="school-backdrop" id="schoolBackdrop" onclick="closeRegionModal()"></div>
+<div class="school-modal" id="schoolModal" onclick="event.stopPropagation()">
+  <button class="school-modal-close" onclick="closeRegionModal()" aria-label="닫기">&times;</button>
+  <div class="school-modal-title" id="schoolModalTitle"></div>
+  <div class="school-modal-count" id="schoolModalCount"></div>
+  <div class="school-modal-hint" id="schoolModalHint"></div>
+  <input type="text" class="school-modal-search" id="schoolModalSearch" placeholder="학교명, 동 검색 (예: 해운대동 반여초)" oninput="renderSchoolModal()">
+  <div class="dong-chip-row" id="schoolModalDongRow"></div>
+  <div id="schoolModalBody"></div>
+</div>
+
+<script>
+  var TYPE_LABELS = { e: '초등학교', m: '중학교', h: '고등학교', o: '특수·기타학교' };
+  var currentSchoolKey = null;
+  var currentDongFilter = null;
+
+  var SUBJECTS = ['국어','영어','수학','과학','사회'];
+  function hashKey(s) {
+    var h = 0;
+    for (var i = 0; i < s.length; i++) { h = (h * 31 + s.charCodeAt(i)) % 997; }
+    return h;
+  }
+
+  function openRegionModal(key) {
+    currentSchoolKey = key;
+    currentDongFilter = null;
+    var parts = key.split('|');
+    document.getElementById('schoolModalTitle').textContent = parts[0].replace(/\([^)]*\)/,'') + ' ' + parts[1];
+    document.getElementById('schoolModalSearch').value = '';
+    var dongList = getCurrentList().map(function(s) { return s.d; }).filter(function(d, i, arr) { return d && arr.indexOf(d) === i; });
+    var hintEl = document.getElementById('schoolModalHint');
+    if (dongList.length) {
+      var h = hashKey(key);
+      var d1 = dongList[0], d2 = dongList[Math.min(1, dongList.length - 1)];
+      var s1 = SUBJECTS[h % 5], s2 = SUBJECTS[(h + 2) % 5];
+      hintEl.textContent = '💬 ' + d1 + ' ' + s1 + ' 과외, ' + d2 + ' ' + s2 + ' 과외 등 ' + parts[1] + ' 전 지역에서 과목별 맞춤 과외 매칭이 가능합니다.';
+    } else {
+      hintEl.textContent = '';
+    }
+    renderDongChips();
+    renderSchoolModal();
+    document.getElementById('schoolModal').classList.add('show');
+    document.getElementById('schoolBackdrop').classList.add('show');
+  }
+  function closeRegionModal() {
+    document.getElementById('schoolModal').classList.remove('show');
+    document.getElementById('schoolBackdrop').classList.remove('show');
+  }
+  document.addEventListener('keydown', function(e) { if (e.key === 'Escape') closeRegionModal(); });
+
+  function getCurrentList() {
+    var raw = (window.SCHOOL_DATA || {})[currentSchoolKey] || [];
+    return Array.isArray(raw) ? raw : [];
+  }
+
+  function renderDongChips() {
+    var list = getCurrentList();
+    var dongs = [];
+    var seen = {};
+    list.forEach(function(s) {
+      if (s.d && !seen[s.d]) { seen[s.d] = true; dongs.push(s.d); }
+    });
+    dongs.sort();
+    var rowEl = document.getElementById('schoolModalDongRow');
+    if (!dongs.length) { rowEl.innerHTML = ''; return; }
+    var html = '<span class="dong-chip' + (currentDongFilter === null ? ' active' : '') + '" onclick="setDongFilter(null)">전체</span>';
+    dongs.forEach(function(d) {
+      html += '<span class="dong-chip' + (currentDongFilter === d ? ' active' : '') + '" onclick="setDongFilter(\'' + d.replace(/'/g, "\\'") + '\')">' + d + '</span>';
+    });
+    rowEl.innerHTML = html;
+  }
+  function setDongFilter(d) {
+    currentDongFilter = d;
+    renderDongChips();
+    renderSchoolModal();
+  }
+
+  function renderSchoolModal() {
+    if (!currentSchoolKey) return;
+    var list = getCurrentList();
+    if (currentDongFilter) list = list.filter(function(s) { return s.d === currentDongFilter; });
+    var q = document.getElementById('schoolModalSearch').value.trim();
+    if (q) {
+      var terms = q.split(/\s+/).filter(Boolean);
+      list = list.filter(function(s) {
+        return terms.every(function(term) {
+          return s.n.indexOf(term) !== -1 || (s.d && s.d.indexOf(term) !== -1);
+        });
+      });
+    }
+    document.getElementById('schoolModalCount').textContent = '전체 ' + list.length + '개교';
+    var byType = { e: [], m: [], h: [], o: [] };
+    list.forEach(function(s) { (byType[s.t] || byType.o).push(s); });
+    var bodyEl = document.getElementById('schoolModalBody');
+    var html = '';
+    var anyShown = false;
+    ['e','m','h','o'].forEach(function(tc) {
+      var items = byType[tc];
+      if (!items.length) return;
+      anyShown = true;
+      html += '<div class="school-type-group"><div class="school-type-label">' + TYPE_LABELS[tc] + ' (' + items.length + ')</div><div class="school-list">';
+      items.forEach(function(s) { html += '<span class="school-item">' + s.n + (s.d ? ' <span style="color:#999">· ' + s.d + '</span>' : '') + '</span>'; });
+      html += '</div></div>';
+    });
+    if (!anyShown) html = '<div class="school-empty">검색 결과가 없습니다.</div>';
+    bodyEl.innerHTML = html;
+  }
+</script>
+<script src="school-data.js"></script>
+
+</body>
+</html>
